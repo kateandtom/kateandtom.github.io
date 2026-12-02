@@ -3,7 +3,11 @@ title: "The Wyoming High Route"
 authors: tom
 ---
 
-It took us over an hour to drive the last twenty miles or so to Green River Lakes. The road was that rutted. Kate and I had stopped at Wind River Brewing in Pinedale first, which I’d happily do again. It was about four by the time we got to the trailhead. We’d put together our own loop for late August, using one of Andrew Skurka’s routes as a starting point. [View our route on CalTopo](https://caltopo.com/m/9DLQP4H).
+It took us over an hour to drive the last twenty miles or so to Green River Lakes. The road was that rutted. Kate and I had stopped at Wind River Brewing in Pinedale first, which I’d happily do again. It was about four by the time we got to the trailhead. We walked our own loop from 25 to 29 August 2026, using one of Andrew Skurka’s routes as a starting point. [View our route on CalTopo](https://caltopo.com/m/9DLQP4H).
+
+![Topographic map of the loop from Green River Lakes past Peak Lake and West Sentinel, returning via the Crescent Lake shortcut](/img/wyoming-high-route/route-map.svg)
+
+*Approximate route drawn from our CalTopo map and trip notes. The green line marks the shortcut we took towards Crescent Lake.*
 
 We walked along the west shore, through a stretch that had burnt. The other side looked greener, and I’d probably try that way next time. Still, the camp we found at the far end of the lake is one of the best I’ve ever had. We went for a swim at sunset. I was still a bit jet-lagged and woke before dawn to mist over the water and moose along the shore. An eagle perched above us while we packed up. We’d barely started walking and I could already have stayed another night.
 

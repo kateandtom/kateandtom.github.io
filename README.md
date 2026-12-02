@@ -13,6 +13,10 @@ Deploy from a branch → `main` → `/`). There is no workflow file and no build
 
 That's deliberate: it has to be possible from a phone, at a hut, on bad signal.
 
+## Draft with Tom’s writing skill
+
+In Codex with this repository open, ask to use `$tom-blog-writing` and attach a voice note or transcript plus any photos. You can request a short, medium, or long entry or let the skill choose a length. From another device, you can also open or share the [skill instructions](.agents/skills/tom-blog-writing/SKILL.md).
+
 ## Posting
 
 See [the quickstart](specs/001-trail-journal-site/quickstart.md). Short version:

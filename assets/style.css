@@ -169,6 +169,11 @@ img {
   height: auto;
 }
 
+img + em {
+  display: block;
+  color: var(--quiet);
+  font-size: 0.9rem;
+}
 /* Map — CSS only, no JavaScript ------------------------------------------- */
 
 .map {

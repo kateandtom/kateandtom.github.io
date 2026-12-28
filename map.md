@@ -1,13 +1,14 @@
 ---
 layout: page
-title: "Where we are"
+title: "Map"
+hide_title: true
 permalink: /map/
 description: "Our Te Araroa route and journal entries."
 ---
 
 ## Te Araroa
 
-A simplified view of our route through Aotearoa New Zealand. Select a marker to read the journal entry from that place. The line is an overview, not a navigation map.
+A simplified view of our route through Aotearoa New Zealand. Select a marker to read the journal entry from that place.
 
 <link rel="stylesheet" href="{{ '/assets/trail/trail.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 
@@ -31,7 +32,7 @@ No entries have a map location yet. We’ll add them as we go.
   {% if post.trip == 'Te Araroa' and post.latitude and post.longitude %}
     {% assign lat = post.latitude | plus: 0 %}{% assign lon = post.longitude | plus: 0 %}
     {% if lat >= -47.0 and lat <= -34.0 and lon >= 166.0 and lon <= 178.9 %}
-<p><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>{% if post.place %} — {{ post.place | escape }}{% endif %} · {{ post.date | date: '%-d %B %Y' }}</p>
+<p><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>{% if post.place %}, {{ post.place | escape }}{% endif %}, {{ post.date | date: '%-d %B %Y' }}</p>
     {% endif %}
   {% endif %}
 {% endfor %}
@@ -48,7 +49,7 @@ No entries have a map location yet. We’ll add them as we go.
     {% endif %}
     {% unless is_mapped %}
       {% assign other_count = other_count | plus: 1 %}
-<p><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a> · {{ post.date | date: '%-d %B %Y' }}</p>
+<p><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>, {{ post.date | date: '%-d %B %Y' }}</p>
     {% endunless %}
   {% endif %}
 {% endfor %}

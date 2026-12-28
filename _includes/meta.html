@@ -16,6 +16,6 @@ Either may be absent; neither leaves a stray comma or an empty element.
 {%- endif -%}
 <p class="meta">
   <time datetime="{{ include.post.date | date_to_xmlschema }}">{{ include.post.date | date: "%-d %B %Y" }}</time>
-  &middot; {% include byline.html post=include.post %}
-  {%- if where != "" %} &middot; {{ where }}{% endif -%}
+  by {% include byline.html post=include.post %}
+  {%- if where != "" %}<br>{{ where }}{% endif -%}
 </p>

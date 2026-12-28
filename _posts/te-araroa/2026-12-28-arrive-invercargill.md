@@ -1,11 +1,11 @@
 ---
-title: """Arriving into New Zealand / Aotearoa"""
+title: "Arriving into New Zealand / Aotearoa"
 published: true
-place: """Invercargill"""
+place: "Invercargill"
 authors: kate
 latitude: -46.41
 longitude: 168.35
-""”--
+---
 
 We left London and took a 13 hr flight to Singapore, arriving Christmas morning feeling quite jet lagged but immediately had to go see the tallest indoor waterfall in the world inside the airport. 
 

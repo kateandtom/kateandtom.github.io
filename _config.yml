@@ -12,8 +12,6 @@ baseurl: ""
 nav:
   - title: "Journal"
     url: "/"
-  - title: "About"
-    url: "/about/"
   - title: "Map"
     url: "/map/"
 

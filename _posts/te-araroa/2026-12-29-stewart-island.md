@@ -24,6 +24,6 @@ The track is in super great condition, and it's maintained so well I think becau
 
 After walking ~4 hrs / 8 miles, we setup camp at Port William with our two person tarp and a bug net underneath for the first time ever (not recommended, you definitely should setup your sleep system before going out on trail 😬). But it setup great! Super spacious.
 
-![]()*The tarp*
+![]()*The tarp (FLAMESCREED TrailStar)*
 
 Looking forward to a morning swim tomorrow!

@@ -13,7 +13,7 @@ Before we start the TA (Te Araroa) we decided to do a bit of a shakedown hike on
 
 ![](/img/te-araroa/IMG_0377.jpeg)*View of Stewart island*
 
-Then we picked up some methylated spirits from the local grocery store for our stove (hot tip you can't travel with flammable liquids at all on the plane) and started walking to start the Raikura track. I got a swim in as well.
+Then we picked up some methylated spirits from the local grocery store for our stove (hot tip you can't travel with flammable liquids at all on the plane) and started walking to start the Rakiura Track. I got a swim in as well.
 
 The track is in super great condition, and it's maintained so well I think because it's a Great Walk meaning it's part of a group of hikes around NZ which are important. It's clear to see why it's in this group because you get a mix of walking in the bush under a canopy of ferns and periodically stepping out onto a beautiful beach with bright blue water. It's truly special!
 

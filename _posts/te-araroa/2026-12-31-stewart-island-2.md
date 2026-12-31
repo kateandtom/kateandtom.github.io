@@ -1,7 +1,7 @@
 ---
 title: "Stewart Island Day 2 + 3"
 published: true
-place: "North Arm Hut, Stewart Island"
+place: "Stewart Island"
 authors: kate
 # Pin moved northwest of North Arm Hut (-46.8835, 168.0200) so it does not overlap Day 1 on the map
 latitude: -46.73

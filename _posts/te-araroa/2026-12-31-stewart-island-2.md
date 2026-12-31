@@ -3,8 +3,9 @@ title: "Stewart Island Day 2 + 3"
 published: true
 place: "North Arm Hut, Stewart Island"
 authors: kate
-latitude: -46.8835
-longitude: 168.0200
+# Pin moved northwest of North Arm Hut (-46.8835, 168.0200) so it does not overlap Day 1 on the map
+latitude: -46.73
+longitude: 167.80
 ---
 
 We started day 2 of the Rakiura track a bit sleepy because we had to enter a campaign of battles against a formidable foe, mosquitos. For some reason our mosquito net did not prevent a whole kingdom of them berating us through the night, I now have bites all over my legs. We think they might be coming from the ground or underneath or something...
